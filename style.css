@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, rgb(27, 75, 102) , rgb(126, 22, 70));
+}
+
+
+h2{
+    color: gold;
+    font-size: 45px;
+    padding-top: 40px;
+    letter-spacing: 6px;
+    text-shadow: 2px 4px gray;
+
+}
+
+#time{
+    border: 2px solid gold;
+    background-color: black;
+    color: White;
+    font-weight: bold;
+    height: 70px;
+    width: 300px;
+    display: flex;
+    position: absolute;
+    top: 40%;
+    left: 36%;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 10px 10px 20px gray;
+}
